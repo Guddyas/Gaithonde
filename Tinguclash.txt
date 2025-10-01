@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Hello this is from tingu
+=======
+
+>>>>>>> dev
